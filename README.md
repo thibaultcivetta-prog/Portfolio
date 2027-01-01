@@ -1,4 +1,3 @@
-
 # Portfolio – Thibault Civetta
 
 ## Conseil | ERP | Systèmes et Réseaux
@@ -76,6 +75,6 @@ Présentation de mon environnement informatique et de mes solutions d'accès.
 
 ---
 
-**Thibault Civetta – CVT Conseil**
+**Thibault Civetta**
 
 Portfolio en évolution continue.
