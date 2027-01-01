@@ -59,11 +59,15 @@ Présentation de mon environnement informatique et de mes solutions d'accès.
 
 ---
 
-### 👤 4. Profil professionnel
+## 👤 Profil professionnel
 
-- [📇 Carte de visite](./Profil/Carte-de-visite.png)
-- [📄 Curriculum Vitae](./Profil/CV.pdf)
+[📄 Consulter mon CV](./Profil/CV.pdf)
 
+### 📇 Carte de visite numérique
+
+<img src="./Profil/Carte.jpeg" width="300" alt="Carte de visite Thibault Civetta">
+
+Scannez le QR code pour accéder à mes coordonnées.
 ---
 
 ## 🛠️ Domaines de compétences
