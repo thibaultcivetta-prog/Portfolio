@@ -65,7 +65,7 @@ Présentation de mon environnement informatique et de mes solutions d'accès.
 
 ### 📇 Carte de visite numérique
 
-<img src="./Profil/Carte.jpg" width="300" alt="Carte de visite Thibault Civetta">
+<img src="./Profil/carte.jpg" width="300" alt="Carte de visite Thibault Civetta">
 
 Scannez le QR code pour accéder à mes coordonnées.
 ---
