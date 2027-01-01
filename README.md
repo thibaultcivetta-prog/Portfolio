@@ -1,6 +1,6 @@
 # Portfolio – Thibault Civetta
 
-## Conseil | ERP | Systèmes et Réseaux
+## ERPRP | Systèmes et Réseaux
 
 Ce portfolio présente mes réalisations, mes projets techniques et fonctionnels ainsi que mon environnement de travail.
 
