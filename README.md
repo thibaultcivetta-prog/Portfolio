@@ -61,7 +61,7 @@ Présentation de mon environnement informatique et de mes solutions d'accès.
 
 ## 👤 Profil professionnel
 
-[📄 Consulter mon CV](./Profil/CV.pdf)
+[📄 Consulter mon CV](./Profil/CV_Thibault_Civetta.pdf)
 
 ### 📇 Carte de visite numérique
 
